@@ -1,37 +1,33 @@
 # Ordex Launcher (Minecraft Launcher)
 
-PyQt6 tabanlı, Python ile geliştirilmiş masaüstü Minecraft başlatıcı arayüzü ve test altyapısı.
+**English** | [Türkçe](README.tr.md)
 
-> **Yasal Uyarı (Disclaimer):** Bu proje Mojang AB veya Microsoft tarafından geliştirilmemiştir, desteklenmemektedir ve onlarla hiçbir bağlantısı yoktur. Bu repoda Minecraft'a ait hiçbir oyun dosyası (`jar`, `assets`, `libraries`, `versions`, `natives`, `mods` vb.) barındırılmaz.
+A desktop Minecraft launcher UI and test suite built with Python and PyQt6.
 
-## Özellikler
+> **Disclaimer:** This project is not affiliated with, endorsed by, or associated with Mojang AB or Microsoft. No copyrighted Minecraft game files (`jar`, `assets`, `libraries`, `versions`, `natives`, `mods`, etc.) are included in this repository.
 
-- **PyQt6 Arayüz (`launcher.pyw`):** Sürüm seçimi, çözünürlük ve bellek (RAM) ayarlarıyla oyun başlatma.
-- **Java Algılama:** Kurulu Java sürümünü otomatik kontrol eder.
-- **Klasör Yönetimi:** `versions`, `assets`, `libraries`, `mods`, `resourcepacks`, `shaderpacks`, `skins` dizinlerini yerel `mc/` klasöründe yönetir.
-- **Paketleme (`build_exe.py` / `ordex.spec`):** PyInstaller ile tek dosya `.exe` üretimi.
-- **Test Altyapısı (`run_tests.py`, `tests/`):** Etkileşim ve başlatma akışları için birim/entegrasyon testleri.
+## Features
 
-## Teknolojiler
+- **PyQt6 GUI (`launcher.pyw`):** Launch the game with version selection, resolution, and memory (RAM) options.
+- **Java Detection:** Automatically checks the installed Java version.
+- **Directory Management:** Organizes `versions`, `assets`, `libraries`, `mods`, `resourcepacks`, `shaderpacks`, and `skins` inside a local `mc/` directory.
+- **Packaging (`build_exe.py` / `ordex.spec`):** Builds a standalone `.exe` via PyInstaller.
+- **Test Suite (`run_tests.py`, `tests/`):** Unit and integration tests covering interactions and launch flows.
 
-- Python 3
-- PyQt6
-- PyInstaller (`build_exe.py`, `ordex.spec`)
-
-## Kurulum ve Çalıştırma
+## Installation & Usage
 
 ```bash
 pip install PyQt6
 python launcher.pyw
 ```
 
-### Testleri Çalıştırma
+### Run Tests
 
 ```bash
 python run_tests.py
 ```
 
-### EXE Oluşturma
+### Build Executable
 
 ```bash
 python build_exe.py
