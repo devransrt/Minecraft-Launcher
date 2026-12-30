@@ -1,0 +1,27 @@
+# Minecraft oyun dosyalari, kutuphaneler, modlar ve telifli icerikler (ASLA yukleme)
+mc/
+assets/
+libraries/
+versions/
+mods/
+natives/
+resourcepacks/
+shaderpacks/
+skins/
+screenshots/
+launcher_settings.json
+
+# Build ve paketleme ciktilari
+build/
+dist/
+__pycache__/
+*.py[cod]
+*$py.class
+*.exe
+
+# Test / gecici / ajan dosyalari
+test_out.txt
+test_err.txt
+*.log
+.agents/
+.env
